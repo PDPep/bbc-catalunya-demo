@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Joint finishes | BBC Catalunya</title><style>
+:root{--ink:#172b20;--muted:#42564a;--brand:#173b27;--line:#cbd5ca;--paper:#f6f3eb}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Arial,sans-serif}
+a{color:inherit;text-underline-offset:.2em}a:focus-visible,button:focus-visible{outline:3px solid #6c8200;outline-offset:3px}
+header{background:var(--brand);color:white;padding:14px max(16px,calc((100vw - 1060px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header strong{font-size:.84rem;letter-spacing:.045em}header nav{display:flex;gap:16px;flex-wrap:wrap}
+main{width:min(1060px,calc(100% - 32px));margin:0 auto;padding:clamp(24px,5vw,62px) 0}
+h1{font-size:clamp(2rem,7vw,4.1rem);letter-spacing:-.05em;line-height:1.04;margin:0 0 .45em}
+.intro{max-width:64ch;color:var(--muted);margin:0 0 1.65rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2.4vw,25px)}
+article{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fffdf8}
+.photo{position:relative;display:block;width:100%;margin:0;padding:0;border:0;background:#dce1d7;cursor:zoom-in;text-align:left}
+.photo svg,dialog svg{display:block;width:100%;height:auto;aspect-ratio:8/5}
+.photo:focus-visible{outline-offset:-5px}.copy{padding:16px 18px 20px}
+h2{font-size:clamp(1.2rem,3vw,1.65rem);margin:0;line-height:1.2}.copy p{margin:.5em 0 .8em;color:var(--muted)}
+.credit{font-size:.85rem;font-weight:650}.note{font-size:.88rem;color:var(--muted);margin:1.6rem 0 0}
+dialog{max-width:min(900px,calc(100% - 24px));width:100%;border:1px solid var(--line);padding:10px;background:#fffdf8;color:var(--ink);border-radius:8px}
+dialog::backdrop{background:#10291ddd}.dialog-bar{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:8px}
+.dialog-bar button{font:inherit;background:var(--brand);color:white;border:0;padding:7px 12px;cursor:pointer;border-radius:4px}
+@media(max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style></head>
+<body><header><strong>BAMBOO BICYCLE CLUB · CATALUNYA</strong><nav aria-label="Finishes"><a href="index.html">Back to the home page</a><a href="kits.html">Explore kits</a></nav></header><main><h1>Joint finishes</h1><p class="intro">Take a closer look where the tubes meet. Aluminium is a different joining method; the other three illustrations show stages or finishes of a flax-wrapped joint.</p><section class="grid" aria-label="Joint finishes"><article><button type="button" class="photo" data-title="Aluminium" aria-label="Enlarge detail: Aluminium"><svg role="img" aria-label="A bamboo tube fitting into a preformed black aluminium lug" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 506 506"><image href="../assets/web/alumini.jpg" width="506" height="506"/></svg></button><div class="copy"><h2>Aluminium</h2><p>A preformed aluminium lug that the bamboo tubes fit into. Notice the clean line where the bamboo meets the black lug.</p><a class="credit" href="https://bamboobicycleclub.org/products/road-bike-frame-kit-bamboo-lugged">See the BBC source · BBC · Road Lugged Kit</a></div></article><article><button type="button" class="photo" data-title="Unsanded flax" aria-label="Enlarge detail: Unsanded flax"><svg role="img" aria-label="Brown flax weave on the rear triangle of Adam’s frame" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 506 506"><image href="../assets/web/lli-sense-polir.jpg" width="506" height="506"/></svg></button><div class="copy"><h2>Unsanded flax</h2><p>The flax weave and resin are visible before sanding. This is a build stage, not a ride-ready finish.</p><a class="credit" href="https://bamboobicycleclub.org/blogs/news/adams-flax-build-video-series">See the BBC source · BBC · Adam’s Flax-Lug Bamboo Build</a></div></article><article><button type="button" class="photo" data-title="Sanded flax" aria-label="Enlarge detail: Sanded flax"><svg role="img" aria-label="Flax seat-tube joint on Miles’s finished frame" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 506 506"><image href="../assets/web/lli-polit.jpg" width="506" height="506"/></svg></button><div class="copy"><h2>Sanded flax</h2><p>Sanding gives a more even surface. On this finished frame, the flax is still visible under the protective finish.</p><a class="credit" href="https://bamboobicycleclub.org/blogs/club-news/miles-mtb-touring-bamboo-bike-build">See the BBC source · BBC · Miles’s MTB Touring Frame</a></div></article><article><button type="button" class="photo" data-title="Sanded and painted flax" aria-label="Enlarge detail: Sanded and painted flax"><svg role="img" aria-label="Black painted head-tube joint on Eric’s city bicycle" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 506 506"><image href="../assets/web/lli-polit-pintat.jpg" width="506" height="506"/></svg></button><div class="copy"><h2>Sanded and painted flax</h2><p>The flax is smoothed before painting. In this example, black paint covers the weave and contrasts with the exposed bamboo.</p><a class="credit" href="https://bamboobicycleclub.org/blogs/club-news/city-bike-by-eric">See the BBC source · BBC · City Bike by Eric</a></div></article></section><p class="note">Concept illustrations generated with AI. The links open the original photographs on the UK club website.</p></main>
+<dialog aria-labelledby="detail-title"><div class="dialog-bar"><strong id="detail-title"></strong><form method="dialog"><button>Close detail</button></form></div><div class="detail"></div></dialog><script>
+const dialog=document.querySelector('dialog'),caption=dialog.querySelector('strong'),slot=dialog.querySelector('.detail');
+for(const b of document.querySelectorAll('.photo')) b.addEventListener('click',()=>{
+  caption.textContent=b.dataset.title;slot.replaceChildren(b.querySelector('svg').cloneNode(true));dialog.showModal();
+});
+dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
+</script></body></html>
